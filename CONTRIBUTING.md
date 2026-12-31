@@ -51,8 +51,8 @@ Two jobs, both on every pull request:
   schedules an evict microtask that races with `await` resumption and the assertion goes
   flaky. Assert on the fake `HttpClient` request count instead.
 - **A public-API change updates README, CHANGELOG and `example/lib/` in the same commit.**
-- **Commits are conventional and lowercase**: `feat:`, `fix:`, `chore:`, `docs:`. No body,
-  no co-author trailers.
+- **Commits are conventional and lowercase**: `feat:`, `fix:`, `chore:`, `docs:`. A body of at
+  most five lines, only to record a why the diff does not show. No co-author trailers.
 
 ## Deliberate gaps
 
